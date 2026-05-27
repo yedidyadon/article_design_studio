@@ -1,0 +1,127 @@
+h1 {
+font-family: "Helvetica";
+font-size: 200px;
+margin-top: 200px;
+margin-bottom: 400px;
+text-align: center;
+letter-spacing: 70px;
+
+}
+
+  .little-title p {
+    font-size: 70px;
+    font-family: "Helvetica";
+    font-weight: 50;
+    margin-bottom: 300px;
+    margin-bottom: 500px;
+    max-width: 1200px;
+
+
+  }
+
+  .little-title{
+        text-align: center;
+
+  }
+.animated-title {
+  display: block;
+  max-width: 90%;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* .paragraph_1 {
+  font-size: 30px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 50%;
+  display: block;
+  font-family: "Helvetica";
+  box-sizing: border-box;
+
+
+
+} */
+/* 
+.black-section-wrapper {
+  background-color: rgb(33, 33, 33);
+    color: white;
+    padding-top: 300px;
+    padding-bottom: 450px;
+    max-width: 100%; 
+    margin-bottom: 400px; */
+/* } */
+
+.web_ver_opener {
+ display: block;
+  max-width: 90%;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 500px;
+}
+
+.magazine_galary {
+  display: flex;
+  justify-content: center;
+  max-width: 1200px;
+  align-items: flex-start;
+  margin: 80px; 
+  padding: 0 20px;
+}
+
+.magazine {
+  width: 22%;
+  height: 300px;
+  margin: 0 8px;
+  object-fit: cover;
+}
+
+
+.title_about {
+font-size: 55px;
+text-align: center;
+margin-top: 400px;
+margin-bottom: 100px;
+font-family: Arial, Helvetica, sans-serif;
+
+
+}   
+
+p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2rem;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 850px;
+  padding: 0 40px;
+  
+}
+
+.title_phonograph {
+font-size: 55px;
+text-align: center;
+margin-left: auto;
+margin-right: auto;
+margin-top: 100px;
+margin-bottom: 100px;
+font-family: Arial, Helvetica, sans-serif; 
+}
+
+.title_films {
+font-size: 55px;
+text-align: center;
+margin-left: auto;
+margin-right: auto;
+margin-top: 100px;
+margin-bottom: 100px;
+font-family: Arial, Helvetica, sans-serif; 
+}
+
+.space_bottom_films {
+  margin-bottom: 200px;
+}
+
+
